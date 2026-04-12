@@ -1,0 +1,20 @@
+node_modules/
+dist/
+build/
+*.js.map
+*.d.ts
+
+# Hardhat
+packages/contracts/artifacts/
+packages/contracts/cache/
+packages/contracts/typechain-types/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist",
+    "paths": {
+      "@black-river/core": ["../core/src"]
+    }
+  },
+  "include": ["src/**/*", "test/**/*"]
+}

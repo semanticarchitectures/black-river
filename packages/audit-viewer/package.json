@@ -1,0 +1,20 @@
+{
+  "name": "@black-river/audit-viewer",
+  "version": "0.1.0",
+  "main": "dist/viewer.js",
+  "scripts": {
+    "build": "tsc",
+    "view": "ts-node -r tsconfig-paths/register src/viewer.ts"
+  },
+  "dependencies": {
+    "@black-river/core": "*",
+    "@black-river/simulators": "*",
+    "ethers": "^6.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.5",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist",
+    "paths": {
+      "@black-river/core": ["packages/core/src"],
+      "@black-river/broker": ["packages/broker/src"],
+      "@black-river/simulators": ["packages/simulators/src"]
+    }
+  },
+  "include": ["scripts/**/*"]
+}
